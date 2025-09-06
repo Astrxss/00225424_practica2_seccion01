@@ -1,0 +1,76 @@
+/*Universal*/
+* {
+    box-sizing: border-box;
+}
+
+/*Type or Tag*/
+p {
+    margin-block: 1.5rem;
+}
+
+/*Classname*/
+.class {
+    text-decoration: underline;
+}
+
+/*ID*/
+#id {
+    font-family: monospace;
+}
+
+/*Relational*/
+li:has(a) {
+    display: flex;
+}
+
+/*Descendant*/
+header h1 {
+    /*Selects all heading 1*/
+}
+
+/*Child*/
+header > h1 {
+    /*Selects all Heading 1*/
+}
+
+/*General Sibling*/
+h1 ~ p {
+    /*Selects a Paragraph*/
+}
+
+/*Adjacent subling*/
+h1 + p{
+    /*Selects a Paragraph*/
+}
+
+/*Chained*/
+h1, p{
+    /*Selects both elements.*/
+}
+
+.container {
+    display: grid;
+    grid-template-columns:
+    1fr 1fr
+    minmax(100px,300px) 3fr
+    repeat(5, 1fr)
+    50px auto 100px 1fr;
+}
+
+.item img {
+    max-width: 100%;
+    max-height: 250px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.item {
+    flex-grow: 1;
+}
+
+.item-2 {
+    flex-grow: 2;
+}

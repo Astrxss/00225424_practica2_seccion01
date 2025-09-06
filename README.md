@@ -1,0 +1,3 @@
+10. Actualice la página en su navegador y pregúntese ¿Hay cambios en la visualización del sitio web? Porqué se dan estos cambios entre tan pocas líneas de diseño CSS.
+RESPUESTA: 
+El cambio se debe a las reglas específicas del CSS que, por medio de la cascada y la prioridad, permiten modificar muchos atributos como colores, tamaños o posiciones. El sistema Grid funciona como una “palanca grande”: con pocas propiedades se puede controlar una gran variedad de aspectos del diseño. Además, la herencia facilita que ciertos estilos se transmitan automáticamente a los elementos hijos. Incluso pequeños ajustes en el modelo de caja o en el layout pueden afectar de forma significativa a bloques completos del sitio web.
